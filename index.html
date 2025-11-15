@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>بشار إبراهيم عبيد — موقع ترويجي</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#0f1724;
+      --card:#0b1220aa;
+      --accent:#06b6d4;
+      --glass: rgba(255,255,255,0.03);
+      --txt:#e6eef8;
+    }
+    *{box-sizing:border-box}
+    body{font-family: 'Inter', system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; margin:0; background:linear-gradient(180deg,#071026 0%, #07182a 100%); color:var(--txt); -webkit-font-smoothing:antialiased}
+    .container{max-width:1100px;margin:36px auto;padding:24px}
+
+    header{display:flex;gap:24px;align-items:center}
+    .avatar{width:150px;height:150px;border-radius:18px;overflow:hidden;flex:0 0 150px;border:4px solid rgba(255,255,255,0.06);background:linear-gradient(135deg, rgba(255,255,255,0.03), rgba(255,255,255,0.01));}
+    .avatar img{width:100%;height:100%;object-fit:cover;display:block}
+    .hero-info{flex:1}
+    h1{margin:0;font-size:1.6rem;line-height:1.05}
+    p.lead{margin:8px 0 16px;color:#cce8ef;opacity:0.9}
+    .actions{display:flex;gap:12px;flex-wrap:wrap}
+    .btn{display:inline-flex;align-items:center;gap:10px;padding:10px 16px;border-radius:12px;text-decoration:none;font-weight:600}
+    .btn-primary{background:linear-gradient(90deg,var(--accent),#7dd3fc);color:#012;box-shadow:0 6px 18px rgba(6,182,212,0.12)}
+    .btn-ghost{background:transparent;border:1px solid rgba(255,255,255,0.06);color:var(--txt)}
+
+    .grid{display:grid;grid-template-columns:1fr 340px;gap:20px;margin-top:28px}
+    .card{background:var(--card);border-radius:16px;padding:18px;backdrop-filter: blur(6px);box-shadow: 0 6px 30px rgba(2,6,23,0.6)}
+
+    .skills{display:flex;flex-wrap:wrap;gap:10px}
+    .skill{background:var(--glass);padding:8px 12px;border-radius:999px;font-size:0.9rem}
+
+    .portfolio-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:12px}
+    .folio-item{height:120px;border-radius:10px;overflow:hidden;background:#071a2b;display:flex;align-items:center;justify-content:center;color:#9fd6e6}
+
+    aside .contact-card{display:flex;flex-direction:column;gap:10px;align-items:stretch}
+    .contact-card a{display:block;padding:12px;border-radius:10px;text-align:center;background:rgba(255,255,255,0.03);text-decoration:none;color:var(--txt)}
+
+    footer{margin-top:28px;color:#9fb6c6;font-size:0.9rem;text-align:center}
+
+    /* responsive */
+    @media(max-width:880px){
+      .grid{grid-template-columns:1fr;gap:16px}
+      header{flex-direction:column;text-align:center}
+      .avatar{width:130px;height:130px;flex:0 0 130px;margin-bottom:10px}
+      .actions{justify-content:center}
+      .portfolio-grid{grid-template-columns:1fr;}
+    }
+      .avatar{width:120px;height:120px;flex:0 0 120px}
+    }
+
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="avatar">
+        <!-- ضع صورتك هنا: استبدل 'photo.jpg' باسم ملف الصورة أو بعنوان URL للصورة -->
+        <img src="252.jpeg".jpeg" alt="بشار ابراهيم عبيد">
+      </div>
+      <div class="hero-info">
+        <h1>بشار عبيد مكتب اليمان لخدمات الالكترونية الحكومية والتأشيرات</h1>
+        <p class="lead">مُدخِل بيانات | خبير تقديم طلبات — احترافي، دقيق، وسريع التنفيذ.</p>
+        <div class="actions">
+          <!-- رقم الهاتف كما زوّدتني به -->
+          <a class="btn btn-primary" href="tel:0789851501">اتصل الآن — 0789851501</a>
+          <a class="btn btn-ghost" href="#contact">إرسال رسالة</a>
+        </div>
+      </div>
+    </header>
+
+    <div class="grid">
+      <main>
+        <section class="card">
+          <h2>عن الخدمات</h2>
+          <p>أقدّم خدمات إدخال بيانات احترافية، إعداد وتقديم الطلبات عبر الإنترنت، وتحويل التصاميم والنماذج إلى نماذج قابلة للتحميل. أعمل بدقة عالية وألتزم بالمواعيد.</p>
+
+          <h3 style="margin-top:14px">المهارات</h3>
+          <div class="skills">
+            <span class="skill">إدخال بيانات</span>
+            <span class="skill">تنسيق Excel</span>
+            <span class="skill">إنشاء نماذج</span>
+            <span class="skill">التعامل مع أنظمة طلبات</span>
+            <span class="skill">متابعة ومراسلات</span>
+          </div>
+
+          <h3 style="margin-top:14px">نماذج سابقة</h3>
+          <div class="portfolio-grid">
+            <div class="folio-item">مشروع 1</div>
+            <div class="folio-item">مشروع 2</div>
+            <div class="folio-item">مشروع 3</div>
+            <div class="folio-item">مشروع 4</div>
+          </div>
+
+          <h3 style="margin-top:14px">رسالة قصيرة مني</h3>
+          <p>أنا بشار — أهتم بتفاصيل الأعمال وأقدّم نتائج دقيقة ومرتّبة. أهتم بالسرية والالتزام بالمواعيد، وسأقوم بمتابعة كل مشروع حتى التسليم.</p>
+        </section>
+
+        <section class="card" style="margin-top:16px">
+          <h2 id="contact">تواصل معي</h2>
+          <p>يمكنك إرسال رسالة عبر النموذج أدناه أو الاتصال بالرقم المباشر.</p>
+          <form onsubmit="event.preventDefault(); alert('شكراً — سأتواصل معك قريباً (هذا نموذج تجريبي).');" style="display:flex;flex-direction:column;gap:10px;margin-top:12px">
+            <input required placeholder="اسمك" style="padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:var(--txt)">
+            <input required placeholder="البريد أو رقم الهاتف" style="padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:var(--txt)">
+            <textarea required placeholder="نص الرسالة" rows="4" style="padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:var(--txt)"></textarea>
+            <button type="submit" class="btn btn-primary">أرسل رسالة</button>
+          </form>
+        </section>
+      </main>
+
+      <aside>
+        <div class="card contact-card">
+          <div style="text-align:center">
+            <strong>معلومات الاتصال</strong>
+            <p style="margin:6px 0 0">بشار إبراهيم عبيد</p>
+            <p style="margin:3px 0 8px;opacity:0.9">الهاتف: 0789851501</p>
+          </div>
+          <a href="tel:0789851501">اتصل الآن</a>
+          <a href="basharabaid90@gmail.com" target="_blank">أرسل بريدًا إلكترونيًا</a>
+          <a href="https://www.facebook.com/share/1MPBuMYWpD/" target="_blank">حسابات اجتماعية</a>
+        </div>
+
+        <div class="card" style="margin-top:14px">
+          <h4>خدمات إضافية</h4>
+          <ul style="padding-left:18px;margin:8px 0 0;color:#cce8ef">
+            <li>تنظيف وتنظيم قواعد البيانات</li>
+            <li>تحويل PDF إلى Excel</li>
+            <li>مراسلة ومتابعة الطلبات</li>
+            <li>طلبات وخدمات الكترونية ومعاملات حكومية الكتلرونية</li>
+            <li>طلبات توظيف</li>
+          </ul>
+        </div>
+      </aside>
+    </div>
+
+    <footer>
+      © 2025 بشار إبراهيم عبيد — جميع الحقوق محفوظة
+    </footer>
+  </div>
+</body>
+</html>
